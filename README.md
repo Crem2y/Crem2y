@@ -35,7 +35,7 @@
 ## Skills & Tools
 
 ### Embedded Software
-- Bare-metal firmware
+- Bare-metal, RTOS firmware
 - MCU-based system architecture
 - Device drivers and middleware
 - Custom communication protocols
