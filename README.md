@@ -9,6 +9,7 @@
 ## Featured Projects
 
 ### Pico Console V2
+![Pico Console V2](doc/pcv2.jpg)
 - [pico-console-v2](https://github.com/Crem2y/pico-console-v2)
   - Dual-RP2350 bare-metal handheld platform with custom firmware and hardware.
   - Layered firmware architecture, bridge protocol, graphics, audio, input, storage, and sensors.
@@ -18,11 +19,13 @@
   - [Showcase (youtube)](https://youtu.be/UDwyUTwtObc)
 
 ### Super Custom Keyboard
+![Super Custom Keyboard](doc/sck.jpg)
 - [super-custom-keyboard](https://github.com/Crem2y/super-custom-keyboard)
   - Modular custom keyboard platform with custom firmware and hardware.
   - Distributed MCU modules connected over I²C.
 
 ### C Array Image Preview
+![ C Array Image Preview](doc/image_preview.png)
 - [c-array-image-preview](https://github.com/Crem2y/c-array-image-preview)
   - [View on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Crem2y.c-array-image-preview)
   - VS Code extension for previewing embedded bitmap/image data directly from C/C++ arrays.
