@@ -10,29 +10,29 @@
 
 ### Pico Console V2
 ![Pico Console V2](doc/pcv2.jpg)
-- [pico-console-v2](https://github.com/Crem2y/pico-console-v2)
+- [Pico Console V2](https://github.com/Crem2y/pico-console-v2)
   - Dual-RP2350 bare-metal handheld platform with custom firmware and hardware.
   - Layered firmware architecture, bridge protocol, graphics, audio, input, storage, and sensors.
   - **Hardware**: [Main Board](https://github.com/Crem2y/rp2350a_main_board) · [Console PCB](https://github.com/Crem2y/pico-console-v2-pcb)
-  - **Firmwares** : [Southbridge](https://github.com/Crem2y/pico-console-v2-sb) · [Bootloader](https://github.com/Crem2y/pico-console-v2-bootloader)
+  - **Firmwares** : [H/W test](https://github.com/Crem2y/pico-console-v2) · [Southbridge](https://github.com/Crem2y/pico-console-v2-sb) · [Bootloader](https://github.com/Crem2y/pico-console-v2-bootloader)
   - **Libraries** : [Bridge Protocol](https://github.com/Crem2y/bridge-protocol) - A standalone, transport-independent packet communication library
   - **Applications**: [Game Boy Emulator](https://github.com/Crem2y/pico-console-v2-gb) · [MIDI Player](https://github.com/Crem2y/pico-console-v2-midi)
   - [Showcase (youtube)](https://youtu.be/UDwyUTwtObc)
 
 ### Super Custom Keyboard
 ![Super Custom Keyboard](doc/sck.jpg)
-- [super-custom-keyboard](https://github.com/Crem2y/super-custom-keyboard)
+- [Super Custom Keyboard](https://github.com/Crem2y/super-custom-keyboard)
   - Modular custom keyboard platform with custom firmware and hardware.
   - Distributed MCU modules connected over I²C.
 
 ### C Array Image Preview
-![ C Array Image Preview](doc/image_preview.png)
-- [c-array-image-preview](https://github.com/Crem2y/c-array-image-preview)
+![C Array Image Preview](doc/image_preview.png)
+- [C Array Image Preview](https://github.com/Crem2y/c-array-image-preview)
   - [View on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Crem2y.c-array-image-preview)
   - VS Code extension for previewing embedded bitmap/image data directly from C/C++ arrays.
 
 ### Logue-like
-- [logue-like](https://github.com/Crem2y/logue-like)
+- [Logue-like](https://github.com/Crem2y/logue-like)
   - A lightweight, turn-based roguelike inspired by the original Rogue.
   - Features limited-information gameplay and a portable game core with separated simulation, dungeon generation, and rendering.
 
