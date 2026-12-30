@@ -15,6 +15,7 @@
   - Layered firmware architecture, bridge protocol, graphics, audio, input, storage, and sensors.
   - **Hardware**: [Main Board](https://github.com/Crem2y/rp2350a_main_board) · [Console PCB](https://github.com/Crem2y/pico-console-v2-pcb)
   - **Firmwares** : [Southbridge](https://github.com/Crem2y/pico-console-v2-sb) · [Bootloader](https://github.com/Crem2y/pico-console-v2-bootloader)
+  - **Libraries** : [Bridge Protocol](https://github.com/Crem2y/bridge-protocol) - A standalone, transport-independent packet communication library
   - **Applications**: [Game Boy Emulator](https://github.com/Crem2y/pico-console-v2-gb) · [MIDI Player](https://github.com/Crem2y/pico-console-v2-midi)
   - [Showcase (youtube)](https://youtu.be/UDwyUTwtObc)
 
